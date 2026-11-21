@@ -31,6 +31,10 @@ export default function Home() {
               <span>Prints Koroshi</span>
               <small>Original artworks</small>
             </Link>
+            <Link className="home-world home-world--rapports" href="/work/prints/rapports">
+              <span>Print Rapports</span>
+              <small>Surface patterns</small>
+            </Link>
           </nav>
         </section>
       </main>

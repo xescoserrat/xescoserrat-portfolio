@@ -1,3 +1,4 @@
+import { rapportMedia } from "../../../content/rapport-media";
 import { SiteHeader } from "../../../components/site-header";
 import { Breadcrumbs } from "../../../components/breadcrumbs";
 import Link from "next/link";
@@ -6,7 +7,7 @@ import { koroshiPrintsArchiveMedia } from "../../../content/koroshi-print-media"
 
 export const metadata = {
   title: "Prints — Francesc Serrat",
-  description: "Fashion print archives for Desigual and Koroshi by Francesc Serrat.",
+  description: "Textile patterns and fashion print archives by Francesc Serrat.",
 };
 
 export default function PrintsPage() {
@@ -18,7 +19,7 @@ export default function PrintsPage() {
         <header className="collection-heading">
           <p className="eyebrow">Prints / Repeat / Surface</p>
           <h1>Prints</h1>
-          <p>Two independent print archives: Desigual surface work and Koroshi artworks.</p>
+          <p>Textile patterns, Desigual surface work and Koroshi artworks.</p>
         </header>
         <nav className="prints-division-list" aria-label="Print archives">
           <Link className="prints-division" href="/work/prints/desigual">
@@ -35,6 +36,12 @@ export default function PrintsPage() {
             <span className="prints-division-description">
               Original Koroshi print artworks, labels and graphic studies — {koroshiPrintsArchiveMedia.length} pieces.
             </span>
+            <span className="prints-division-arrow" aria-hidden="true">↗</span>
+          </Link>
+          <Link className="prints-division" href="/work/prints/rapports">
+            <span className="prints-division-index">03</span>
+            <span className="prints-division-title">Print Rapports</span>
+            <span className="prints-division-description">Original textile patterns — {rapportMedia.length} selected designs.</span>
             <span className="prints-division-arrow" aria-hidden="true">↗</span>
           </Link>
         </nav>
