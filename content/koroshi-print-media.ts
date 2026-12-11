@@ -1,7 +1,5 @@
 import { localOriginal, type MediaAsset } from "./projects";
 
-const sourceRoot = "/Users/xesco/Desktop/prints koroshi";
-
 function print(
   index: number,
   filename: string,
@@ -11,15 +9,13 @@ function print(
 ): MediaAsset {
   return {
     ...localOriginal(`/images/archives/koroshi-prints/${String(index).padStart(3, "0")}.webp`, alt, aspect, {
-      sourcePath: `${sourceRoot}/${filename}`,
+      sourcePath: filename,
       note: "Optimized local-original export supplied for the Koroshi print archive.",
     }),
     caption,
   };
 }
 
-// The complete user-confirmed Koroshi print folder. One byte-identical duplicate
-// screenshot is intentionally represented once so the archive never repeats work.
 export const koroshiPrintsArchiveMedia: MediaAsset[] = [
   print(1, "03-koroshi-no-bad-days.png", "Koroshi No Bad Days graphic artwork", "portrait", "No Bad Days — Koroshi graphic artwork."),
   print(2, "04-koroshi-tokyo-surf.png", "Koroshi Tokyo Surf graphic artwork", "square", "Tokyo Surf — Koroshi graphic artwork."),
@@ -61,4 +57,43 @@ export const koroshiPrintsArchiveMedia: MediaAsset[] = [
   print(38, "Serigrafía Raised by the Sea.png", "Koroshi Raised by the Sea screen print", "portrait", "Raised by the Sea — screen print artwork."),
   print(39, "koroshi-coral-allover-black-transparent-4096-300ppi.png", "Koroshi coral all-over print", "square", "Coral all-over print artwork."),
   print(40, "koroshi-tropical-collage-allover-black-transparent-final-300ppi.png", "Koroshi tropical collage all-over print", "square", "Tropical collage all-over print artwork."),
+  print(41, "89a07e09-1dfb-4459-917e-f5bd827baaf9.png", "Koroshi print artwork study", "portrait"),
+  print(42, "a7e81c6b-b91b-430d-97ff-9e7c47aa75ec.png", "Koroshi print artwork study", "landscape"),
+  print(43, "Archivo futurista del motor japonés-1.png", "Koroshi — Archivo futurista del motor japonés", "portrait"),
+  print(44, "Arco tipográfico de MANIAK SAINTS-2.png", "Koroshi — Arco tipográfico de MANIAK SAINTS", "landscape"),
+  print(45, "Calavera grabada con humo japonés.png", "Koroshi — Calavera grabada con humo japonés", "square"),
+  print(46, "Captura de pantalla 2026-10-08 a las 14.33.24.jpg", "Koroshi print artwork study", "portrait"),
+  print(47, "Captura de pantalla 2026-10-08 a las 15.16.37.jpg", "Koroshi print artwork study", "portrait"),
+  print(48, "Captura de pantalla 2026-10-08 a las 15.43.00.jpg", "Koroshi print artwork study", "portrait"),
+  print(49, "Captura de pantalla 2026-10-08 a las 15.43.54.jpg", "Koroshi print artwork study", "landscape"),
+  print(50, "Captura de pantalla 2026-10-09 a las 15.22.23.jpg", "Koroshi print artwork study", "portrait"),
+  print(51, "Captura de pantalla 2026-10-09 a las 16.03.28.jpg", "Koroshi print artwork study", "portrait"),
+  print(52, "Captura de pantalla 2026-10-09 a las 16.19.20.jpg", "Koroshi print artwork study", "square"),
+  print(53, "Captura de pantalla 2026-10-09 a las 16.20.08.jpg", "Koroshi print artwork study", "square"),
+  print(54, "Captura de pantalla 2026-10-13 a las 11.59.00.jpg", "Koroshi print artwork study", "portrait"),
+  print(55, "Coupé futurista bajo un sol rojo.png", "Koroshi — Coupé futurista bajo un sol rojo", "portrait"),
+  print(56, "Coupé japonés de carreras en ciudad retrofuturista.png", "Koroshi — Coupé japonés de carreras en ciudad retrofuturista", "portrait"),
+  print(57, "Dragón de Kioto, blanco y rojo.png", "Koroshi — Dragón de Kioto, blanco y rojo", "portrait"),
+  print(58, "Dragón japonés de Kyoto en tinta negra.png", "Koroshi — Dragón japonés de Kyoto en tinta negra", "portrait"),
+  print(59, "Dragón japonés rojo y flores blancas.png", "Koroshi — Dragón japonés rojo y flores blancas", "portrait"),
+  print(60, "Dragón japonés rojo y tipografía negra.png", "Koroshi — Dragón japonés rojo y tipografía negra", "portrait"),
+  print(61, "Dragón japonés y tipografía coral-2.png", "Koroshi — Dragón japonés y tipografía coral", "portrait"),
+  print(62, "Dragón oriental en blanco y bermellón.png", "Koroshi — Dragón oriental en blanco y bermellón", "portrait"),
+  print(63, "Emblema punk con calavera, hoja y rayo.png", "Koroshi — Emblema punk con calavera, hoja y rayo", "landscape"),
+  print(64, "Estampado KOROSHI vintage_ hoja, rayo y calavera-2.png", "Koroshi — Estampado KOROSHI vintage —  hoja, rayo y calavera", "landscape"),
+  print(65, "Firma roja sobre tipografía audaz-1.png", "Koroshi — Firma roja sobre tipografía audaz", "landscape"),
+  print(66, "Koi japoneses con cerezos y tipografía roja.png", "Koroshi — Koi japoneses con cerezos y tipografía roja", "portrait"),
+  print(67, "Koroshi Man_ tipografía vintage en tres tintas.png", "Koroshi — Koroshi Man —  tipografía vintage en tres tintas", "square"),
+  print(68, "Kyoto en blanco y negro.png", "Koroshi — Kyoto en blanco y negro", "square"),
+  print(69, "Kyoto nocturno y coupé futurista.png", "Koroshi — Kyoto nocturno y coupé futurista", "portrait"),
+  print(70, "Letras serpenteantes para moteros de invierno.png", "Koroshi — Letras serpenteantes para moteros de invierno", "landscape"),
+  print(71, "Logotipo KOROSHI BRAND en arco negro-1.png", "Koroshi — Logotipo KOROSHI BRAND en arco negro", "landscape"),
+  print(72, "Logotipo vintage de Koroshi Brand (1).png", "Koroshi — Logotipo vintage de Koroshi Brand", "landscape"),
+  print(73, "MANIAKS_ revolución tipográfica en blanco y negro.png", "Koroshi — MANIAKS —  revolución tipográfica en blanco y negro", "portrait"),
+  print(74, "Muestrario tipográfico japonés para moda masculina.png", "Koroshi — Muestrario tipográfico japonés para moda masculina", "portrait"),
+  print(75, "Planeta dibujado a mano, acción ecológica.png", "Koroshi — Planeta dibujado a mano, acción ecológica", "portrait"),
+  print(76, "Supercoupé cibernético en Tokio futurista.png", "Koroshi — Supercoupé cibernético en Tokio futurista", "portrait"),
+  print(77, "Tipografía japonesa vintage con óvalo central.png", "Koroshi — Tipografía japonesa vintage con óvalo central", "landscape"),
+  print(78, "Trama abstracta de trazos blancos.png", "Koroshi — Trama abstracta de trazos blancos", "square"),
+  print(79, "X negro con símbolos punk.png", "Koroshi — X negro con símbolos punk", "square"),
 ];

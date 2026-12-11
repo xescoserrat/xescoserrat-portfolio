@@ -2138,7 +2138,15 @@
     "height": 1489,
     "source": "/Volumes/TRABAJO HD/MUESTRARIO AW 26-27/2621JA27/2621JA27 SKETCH.pdf",
     "print": null,
-    "printPage": 3
+    "printPage": 3,
+    "official": {
+      "sourceType": "official-brand-source",
+      "sourceName": "koroshishop.com",
+      "sourceUrl": "https://koroshishop.com/en-gb/products/mens-pearl-grey-padded-puffer-jacket",
+      "imageUrl": "https://koroshishop.com/cdn/shop/files/2621JA27_000130_1.jpg?v=1785928037",
+      "title": "Men's Pearl Grey Padded Puffer Jacket",
+      "image": "/images/koroshi/archive/aw26-27/2621ja27-official.jpg"
+    }
   },
   {
     "code": "2621JA46",
@@ -2814,7 +2822,15 @@
     "source": "/Volumes/TRABAJO HD/MUESTRARIO AW 26-27/2621SU60/2621SU60 SKETCH.pdf",
     "print": "/images/koroshi/archive/aw26-27/2621su60-print.webp",
     "printPage": 3,
-    "cropped": true
+    "cropped": true,
+    "official": {
+      "sourceType": "official-brand-source",
+      "sourceName": "koroshishop.com",
+      "sourceUrl": "https://koroshishop.com/fr-ch/products/veste-sweat-homme-capuche-effet-delave-noire-koroshi",
+      "imageUrl": "https://koroshishop.com/cdn/shop/files/2621SU60_000003_1.jpg?v=1785928961",
+      "title": "Men's Washed-Effect Black Hooded Sweatshirt",
+      "image": "/images/koroshi/archive/aw26-27/2621su60-official.jpg"
+    }
   },
   {
     "code": "2621SU61",
@@ -2859,7 +2875,15 @@
     "source": "/Volumes/TRABAJO HD/MUESTRARIO AW 26-27/2621TR35/2621TR35 SKETCH.pdf",
     "print": "/images/koroshi/archive/aw26-27/2621tr35-print.webp",
     "printPage": 2,
-    "cropped": true
+    "cropped": true,
+    "official": {
+      "sourceType": "official-brand-source",
+      "sourceName": "koroshishop.com",
+      "sourceUrl": "https://koroshishop.com/en-ch/products/mens-cable-knit-jumper-burgundy",
+      "imageUrl": "https://koroshishop.com/cdn/shop/files/2621TR35_000017_1.jpg?v=1785497067",
+      "title": "Men's Burgundy Cable-Knit Jumper",
+      "image": "/images/koroshi/archive/aw26-27/2621tr35-official.jpg"
+    }
   },
   {
     "code": "2621TR55",
@@ -2897,7 +2921,15 @@
     "height": 1154,
     "source": "/Volumes/TRABAJO HD/MUESTRARIO AW 26-27/2621TR61/2621TR61 SKETCH.pdf",
     "print": null,
-    "cropped": true
+    "cropped": true,
+    "official": {
+      "sourceType": "official-brand-source",
+      "sourceName": "koroshishop.com",
+      "sourceUrl": "https://koroshishop.com/products/jersey-tecnico-regular-basic-crew-gris-perla-pearl-grey",
+      "imageUrl": "https://koroshishop.com/cdn/shop/files/2621TR61_000130_1.jpg?v=1785497399",
+      "title": "Men's Pearl Grey Regular Crew Knit",
+      "image": "/images/koroshi/archive/aw26-27/2621tr61-official.jpg"
+    }
   },
   {
     "code": "2621TR75",
